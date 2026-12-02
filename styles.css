@@ -43,3 +43,5 @@
 @media(max-width:520px){.signup-panel{padding:1.5rem}}
 
 .signup-note{margin-top:.6rem;font-size:var(--xs);color:var(--muted)}
+/* AI in the Courts issue pages */
+.issue-wrap{max-width:860px}.issue-title{font-size:var(--h2);margin-bottom:1.2rem}.issue-items{margin-top:2.5rem;display:grid;gap:1.5rem}.issue-item{background:var(--paper);border:1px solid var(--line);padding:clamp(1.25rem,3vw,2rem)}.issue-item h3{margin:.35rem 0 .8rem}.issue-item a,.issue-out a{color:var(--navy);text-decoration:underline}.issue-meta{font-size:var(--xs);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:.4rem}.issue-note{margin-top:2rem;padding:1.5rem;border-left:3px solid var(--gold);background:var(--soft)}.issue-note .eyebrow{margin-bottom:.5rem}.issue-cta{margin-top:2.5rem}.issue-cta h3{margin-bottom:.6rem}.issue-cta .button{margin-top:1.2rem}.issue-fine{margin-top:2rem;font-size:var(--xs);color:var(--muted)}.issue-out{margin-top:1rem;padding:.8rem 1rem;background:var(--paper);border-left:3px solid var(--gold)}

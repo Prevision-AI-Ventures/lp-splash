@@ -20,6 +20,7 @@
   }));
   const form = document.querySelector('#inquiry-form');
   const ready = document.querySelector('#email-ready');
+  if (!form || !type || !ready) return;
   form.addEventListener('change', () => { ready.hidden = true; });
   form.addEventListener('submit', function (e) {
     e.preventDefault();
