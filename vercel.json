@@ -22,6 +22,11 @@
   ],
   "redirects": [
     {
+      "source": "/navigator/video",
+      "destination": "/navigator#video",
+      "statusCode": 302
+    },
+    {
       "source": "/video",
       "destination": "/#video",
       "statusCode": 302
