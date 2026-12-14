@@ -45,3 +45,16 @@
 .signup-note{margin-top:.6rem;font-size:var(--xs);color:var(--muted)}
 /* AI in the Courts issue pages */
 .issue-wrap{max-width:860px}.issue-title{font-size:var(--h2);margin-bottom:1.2rem}.issue-items{margin-top:2.5rem;display:grid;gap:1.5rem}.issue-item{background:var(--paper);border:1px solid var(--line);padding:clamp(1.25rem,3vw,2rem)}.issue-item h3{margin:.35rem 0 .8rem}.issue-item a,.issue-out a{color:var(--navy);text-decoration:underline}.issue-meta{font-size:var(--xs);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:.4rem}.issue-note{margin-top:2rem;padding:1.5rem;border-left:3px solid var(--gold);background:var(--soft)}.issue-note .eyebrow{margin-bottom:.5rem}.issue-cta{margin-top:2.5rem}.issue-cta h3{margin-bottom:.6rem}.issue-cta .button{margin-top:1.2rem}.issue-fine{margin-top:2rem;font-size:var(--xs);color:var(--muted)}.issue-out{margin-top:1rem;padding:.8rem 1rem;background:var(--paper);border-left:3px solid var(--gold)}
+/* Legal request box (posts to precision-score.com/request/legal) */
+.inquiry-panel input[type=text],.inquiry-panel input[type=email],.inquiry-panel input[type=tel],.inquiry-panel input[type=url],.inquiry-panel input[type=date],.inquiry-panel input[type=file],.inquiry-panel textarea{display:block;width:100%;min-width:0;padding:.75rem .6rem;background:var(--bg);color:var(--ink);border:1px solid #abb7ba;border-radius:2px;font:inherit;font-size:16px}
+.inquiry-panel input[type=file]{padding:.5rem;font-size:var(--sm)}
+.inquiry-panel textarea{resize:vertical;min-height:6rem}
+.rq-row{display:grid;grid-template-columns:1fr 1fr;gap:0 1rem}.rq-row>div{min-width:0}
+.rq-hint{font-size:var(--xs);color:var(--muted);margin-top:.35rem}
+.rq-check{display:flex;gap:.6rem;align-items:flex-start;margin-top:1.2rem}.rq-check input{margin-top:.3rem;width:1.1rem;height:1.1rem;flex-shrink:0}.inquiry-panel .rq-check label{margin:0;font-weight:500}
+.rq-hp{position:absolute!important;left:-10000px;width:1px;height:1px;overflow:hidden}
+.rq-turnstile{margin-top:1rem}
+.rq-error{margin-top:1rem;padding:.6rem .8rem;background:#fbeaea;color:#8b2e2e;font-size:var(--sm)}
+.rq-mailnote{margin-top:1rem;font-size:var(--sm);color:var(--muted)}
+#rq-done{border-top:1px solid var(--line);margin-top:1.4rem;padding-top:1.2rem}
+@media(max-width:640px){.rq-row{grid-template-columns:1fr}}
