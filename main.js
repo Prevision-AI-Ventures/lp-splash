@@ -26,7 +26,7 @@
     e.preventDefault();
     const role = document.querySelector('#role').value;
     const body = `Hello,\n\nI would like to discuss: ${type.value}.\nMy role: ${role}.\n\nGeneral stage and purpose: [add a brief, non-confidential description]\nDocuments available: [describe the types of documents]\nAny deadline: [add the date and time zone, if applicable]\n\nPlease confirm the scope and next steps for this review.\n\nNo confidential records are attached.`;
-    document.querySelector('#email-link').href = `mailto:precision-ai-ventures@proton.me,info@legalprecision.ai?subject=${encodeURIComponent('LegalPrecision AI inquiry: '+type.value)}&body=${encodeURIComponent(body)}`;
+    document.querySelector('#email-link').href = `mailto:info@legalprecision.ai?cc=precision-ai-ventures@proton.me&subject=${encodeURIComponent('LegalPrecision AI inquiry: '+type.value)}&body=${encodeURIComponent(body)}`;
     ready.hidden = false;
     ready.scrollIntoView({block:'nearest',behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
   });
