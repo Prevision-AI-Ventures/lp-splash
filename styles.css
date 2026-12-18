@@ -50,3 +50,6 @@
 .individuals{margin:2.5rem 0 2rem;padding:1.5rem 1.8rem;background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--gold)}
 .individuals h3{margin-bottom:.5rem}
 .individuals p{font-size:var(--sm);color:var(--muted);max-width:75ch}
+.assessment-cta{flex-direction:column;align-items:stretch}
+.assessment-cta p{width:100%}
+.assessment-cta .button{width:100%;text-align:center;justify-content:center}
